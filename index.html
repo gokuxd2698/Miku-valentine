@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Miku ❤️ Vishal</title>
+<style>
+body{
+  background:#ffd6e8;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:sans-serif;
+}
+.card{
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+button{
+  padding:15px 40px;
+  font-size:18px;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  margin:10px;
+}
+#yes{ background:#ff4d79; color:white;}
+#no{ background:#eee; position:absolute;}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h2>🐥</h2>
+<h1>Miku, will you be my Valentine? 💖</h1>
+<button id="yes" onclick="yes()">Yes</button>
+<button id="no" onmouseover="move()">No</button>
+</div>
+
+<script>
+function move(){
+  let x=Math.random()*300;
+  let y=Math.random()*300;
+  document.getElementById("no").style.transform=`translate(${x}px,${y}px)`;
+}
+function yes(){
+  document.querySelector(".card").innerHTML =
+  "<h1>Yayyy 😍</h1><p>Miku, you just made Vishal the happiest ❤️</p>";
+}
+</script>
+
+</body>
+</html>
